@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="counter.css">
+    <script src="counter.js" defer></script>
+</head>
+<body>
+    <div class="counter">
+        <div class="caption">
+        <h2 class="capName">Tik-Tik Counter</h2>
+       </div>
+        <div class="setLimit">
+            <h3 class="limitCaption">Set Limit</h3>
+            <input type="number" placeholder="Lower-limit" id="ll">
+            <input type="number" placeholder="Upper-limit" id="ul">
+            <button onclick="takevalue()">set</button>
+
+            
+        </div><br>
+        <div class="in-de-re">
+            <div class="incre-decre">
+            <button id="increment" class="incre">&#10133;</button>
+            <output id="count" class="count_display">0</output>
+            <button id="decrement" class="decree">&#10134;</button>
+            </div>
+            <div class="reset"><button id="reset">Reset</button></div>
+    
+        </div>
+</body>
+</html>
